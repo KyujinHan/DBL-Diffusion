@@ -49,8 +49,9 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 1. [TriLayer Datasets📚](https://github.com/KyujinHan/DBL-Diffusion#trilayer-dataset)
 2. [Conda🤖](https://github.com/KyujinHan/DBL-Diffusion#conda)
 3. [Inference🌊](https://github.com/KyujinHan/DBL-Diffusion#inference)
-4. [ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
-5. [BibTex](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
+4. [Training🤗](https://github.com/KyujinHan/DBL-Diffusion#training)
+5. [ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
+6. [BibTex](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
 
   
 # TriLayer Dataset📚
@@ -100,7 +101,21 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 | --- | --- | --- | --- | --- | --- |
 | **DBL-Insert** | **[kyujinpy/DBL-Insert🤗](https://huggingface.co/kyujinpy/DBL-Insert)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
 | **DBL-Decompose** | **[kyujinpy/DBL-Decompose🤗](https://huggingface.co/kyujinpy/DBL-Decompose)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
-> ⚠️Inference time (one A100 80GB): about 60 min per video.
+> ⚠️Inference time (`one A100 80GB`): about 60 min per video.
+
+## DBL-Insert⭐
+```python
+(To be continue...)
+```
+
+## DBL-Decompose⭐
+```python
+(To be continue...)
+```
+
+# Training🤗
+First, you need to prepare [TriLayer](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA) dataset and ensure that its directory structure matches the format above.  
+Our training scripts are configured for `four NVIDIA A100 80GB GPUs`.  
 
 ## DBL-Insert⭐
 ```python
@@ -123,6 +138,7 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 - [x] Release demo video
 - [ ] Release inference code and weights
 - [ ] Release dataset and benchmark
+- [ ] Release training code
 - [ ] Release ComfyUI
 
 # BibTex
