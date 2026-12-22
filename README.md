@@ -54,17 +54,21 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 
   
 # TriLayer Dataset📚
-![](./images/dataset.jpg)   
-To support learning layered representations that capture both object appearance and object-induced visual effects, **🔥TriLayer🔥** provides aligned composite, background, and foreground videos for each sample. The composite video contains the original scene with the object present. The foreground video and its alpha matte capture both opaque object regions and semi-transparent effects such as shadows and reflections. The background video contains neither the object nor its associated effects, serving as a clean reference for decomposition and as the input for layered object insertion. Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background. Each sample additionally provides the object name and a VLM-generated caption describing its appearance and associated effects, which serve as conditioning signals for both **DBL-Insert** and **DBL-Decompose**. The dataset contains 3,908 video triplets spanning diverse objects, motions, environments, and lighting conditions.
-  
-```python
-(To be continue...)
-```  
-  
+| ![](./images/dataset.jpg) | 
+|:--:| 
+| *🔥TriLayer🔥** provides aligned composite, background, and foreground videos for each sample.* |
+The composite video contains the original scene with the object present. The foreground video and its alpha matte capture both opaque object regions and semi-transparent effects such as shadows and reflections. The background video contains neither the object nor its associated effects, serving as a clean reference for decomposition and as the input for layered object insertion. Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background. The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
+
+```
+(TO-DO)
+```
+**TriLayer Dataset🤗: [kyujinpy/TriLayer-RGBA](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA)**
+
+
 ## Background refinement
 | ![](./images/agbi.jpg) | 
 |:--:| 
-| *Comparison of background refinement with inpainting-based results (Figure S25 in the paper).* |
+| *Comparison of background refinement with inpainting-based results.* |
 
 Existing video object removal methods can remove the target object and their visual effects, but often leave residual artifacts (e.g., afterimage and ghosting) in the reconstructed background.   
   
