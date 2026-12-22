@@ -48,10 +48,9 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 # Table of Contents📖
 1. [TriLayer Datasets📚](https://github.com/KyujinHan/DBL-Diffusion#trilayer-dataset)
 2. [Conda🤖](https://github.com/KyujinHan/DBL-Diffusion#conda)
-3. [Training🤗](https://github.com/KyujinHan/DBL-Diffusion#training)
-4. [Inference🌊](https://github.com/KyujinHan/DBL-Diffusion#inference)
-5. [ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
-6. [BibTex](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
+3. [Inference🌊](https://github.com/KyujinHan/DBL-Diffusion#inference)
+4. [ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
+5. [BibTex](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
 
   
 # TriLayer Dataset📚
@@ -80,17 +79,6 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 (To be continue...)
 ```
   
-# Training🤗
-## DBL-Insert⭐
-```python
-(To be continue...)
-```
-
-## DBL-Decompose⭐
-```python
-(To be continue...)
-```
-
 # Inference🌊
 ## DBL-Insert⭐
 ```python
@@ -112,8 +100,7 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 # TO-DO list
 - [x] Release demo video
 - [ ] Release inference code and weights
-- [ ] Release dataset
-- [ ] Release training code
+- [ ] Release dataset and benmarks
 - [ ] Release ComfyUI
 
 # BibTex
