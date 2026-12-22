@@ -56,7 +56,7 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 # TriLayer Dataset📚
 | ![](./images/dataset.jpg) | 
 |:--:| 
-| *🔥TriLayer🔥** provides aligned composite, background, and foreground videos for each sample.* |
+| *🔥TriLayer🔥 provides aligned composite, background, and foreground videos for each sample.* |
 
 The composite video contains the original scene with the object present. The foreground video and its alpha matte capture both opaque object regions and semi-transparent effects such as shadows and reflections. The background video contains neither the object nor its associated effects, serving as a clean reference for decomposition and as the input for layered object insertion. Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background. The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
 
@@ -64,7 +64,12 @@ The composite video contains the original scene with the object present. The for
 # File structure
 (TODO)
 ```
-**Download the TriLayer dataset 🤗: [TODO]()**
+
+| Dataset | **Link🤗** | Number of videos | Frames | Resolution | Public |
+| --- | --- |
+| **TriLayer** | **[kyujinpy/TriLayer-RGBA🤗](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA)** | 3,908 | 81 | 480 x 832 | ❌ |
+| **VLD-Benchmark** | **[kyujinpy/VLD-Benchmark🤗](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark)** | 50 | 81 | 480 x 832 | ❌ |
+> VLD-Benchmark: Independent video layer decomposition benchamark
 
 ## Background refinement
 | ![](./images/agbi.jpg) | 
