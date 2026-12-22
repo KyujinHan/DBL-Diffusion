@@ -100,6 +100,7 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 | --- | --- | --- | --- | --- | --- |
 | **DBL-Insert** | **[kyujinpy/DBL-Insert🤗](https://huggingface.co/kyujinpy/DBL-Insert)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
 | **DBL-Decompose** | **[kyujinpy/DBL-Decompose🤗](https://huggingface.co/kyujinpy/DBL-Decompose)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
+> ⚠️Inference time (one A100 80GB): about 60 min per video.
 
 ## DBL-Insert⭐
 ```python
