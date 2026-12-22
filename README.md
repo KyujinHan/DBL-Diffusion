@@ -91,6 +91,11 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 ```
   
 # Inference🌊
+| Model | **Link🤗** | Frames | Resolution | CFG | Public |
+| --- | --- | --- | --- | --- | --- |
+| **DBL-Insert** | **[kyujinpy/DBL-Insert🤗](https://huggingface.co/kyujinpy/DBL-Insert)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
+| **DBL-Decompose** | **[kyujinpy/DBL-Decompose🤗](https://huggingface.co/kyujinpy/DBL-Decompose)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
+
 ## DBL-Insert⭐
 ```python
 (To be continue...)
