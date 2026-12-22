@@ -111,7 +111,7 @@ To this end, we propose the **âœ¨Appearance-Guided Background Inpainting (AGBI)â
 # TO-DO list
 - [x] Release demo video
 - [ ] Release inference code and weights
-- [ ] Release dataset and benmarks
+- [ ] Release dataset and benchmark
 - [ ] Release ComfyUI
 
 # BibTex
