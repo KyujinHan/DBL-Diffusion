@@ -87,8 +87,11 @@ Existing video object removal methods can remove the target object and their vis
 To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)✨** for refining residual artifacts in object-removed backgrounds with appearance guidance from the source video.
 
 ```python
-(To be continue...)
+cd ./AGBI
+
+python agbi_refined.py
 ```  
+For more implementation details, please refer to the code [AGBI_README.md]()🤗.  
 > ✨Code reference: [Training-free video editing](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing). 
 
 # Conda🤖
