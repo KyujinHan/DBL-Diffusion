@@ -7,7 +7,7 @@ python agbi_refined.py
 ```
 > Implement `trilayer_inpainting_caption_subset.csv`
 
-## Ready
+## Prepare Videos
 ```bash
 AGBI/
 ├── background_refine_agbi # Results (folder)
