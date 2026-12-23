@@ -69,7 +69,7 @@ Although each sample contains three aligned videos, these are not independent la
 The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
 
 ```
-# TriLayer file structure (recommendation)
+# TriLayer file structure
 (TODO)
 ```
 
