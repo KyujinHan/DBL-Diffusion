@@ -111,7 +111,7 @@ pip install -e .
 
 | Model | **Link🤗** | Frames | Resolution | CFG | Public |
 | --- | --- | --- | --- | --- | --- |
-| **WAN-Alpha-v1.0** | **[kyujinpy/WAN-Alpha-v1.0🤗](https://huggingface.co/kyujinpy/WAN-Alpha-v1.0)** | - | - | - | ❌(unofficial) |
+| **RGBA VAE(WAN-Alpha)** | **[kyujinpy/WAN-Alpha-v1.0🤗](https://huggingface.co/kyujinpy/WAN-Alpha-v1.0)** | - | - | - | ✅ (unofficial) |
 | **DBL-Insert** | **[kyujinpy/DBL-Insert🤗](https://huggingface.co/kyujinpy/DBL-Insert)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
 | **DBL-Decompose** | **[kyujinpy/DBL-Decompose🤗](https://huggingface.co/kyujinpy/DBL-Decompose)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
 > ⚠️Inference time (`one A100 80GB`): about 60 min per video.
