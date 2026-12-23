@@ -91,7 +91,7 @@ cd ./AGBI
 
 python agbi_refined.py
 ```  
-For more implementation details, please refer to the code [AGBI_README.md]()🤗.  
+For more implementation details, please refer to the code [AGBI_README.md](https://github.com/KyujinHan/DBL-Diffusion/tree/master/AGBI)🤗.  
 > ✨Code reference: [Training-free video editing](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing). 
 
 # Conda🤖
