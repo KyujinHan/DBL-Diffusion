@@ -5,7 +5,7 @@ A training-free approach to removing residual artifacts and restoring background
 ```python
 python agbi_refined.py
 ```
-> Implement `trilayer_inpainting_caption_subset.csv`
+> Implement `trilayer_inpainting_caption_subset.xlsx`
 
 ## Prepare Videos
 ```bash
