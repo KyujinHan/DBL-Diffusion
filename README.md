@@ -132,6 +132,11 @@ pip install -e .
 First, you need to prepare [TriLayer](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA) dataset and ensure that its directory structure matches the format above.  
 Our training scripts are configured for `four NVIDIA A100 80GB GPUs`.  
 
+> [!WARNING]
+> Compatibility between the newly updated **TriLayer dataset** on HuggingFace
+> and our training code has not yet been tested.
+> Please verify the dataset structure before training.
+
 ## DBL-Insert⭐
 ```python
 (To be continue...)
