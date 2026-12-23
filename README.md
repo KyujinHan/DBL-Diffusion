@@ -42,8 +42,9 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 **🤗We will publicly release the code, dataset, and pretrained models soon ([issue #1](https://github.com/KyujinHan/DBL-Diffusion/issues/1)).🤗**  
 
 # News
+**⭐[2026. 12. 24.] - Release out TriLayer dataset! Please check out [kyujinpy/TriLayer-RGBA](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA)! 🔥🔥**  
 **[2026. 12. 23.] - Release out video layer decomposition benchmark! Please check out [kyujinpy/VLD-Benchmark](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark)! 🔥**  
-**[2026. 12. 18.] - DBL-Diffusion has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)! 🎉🎉**  
+**⭐[2026. 12. 18.] - DBL-Diffusion has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)! 🎉🎉**  
 **[2026. 09. 27.] - Release the [project-page](https://kyujinhan.github.io/dual-branch-layered-diffusion/) and teaser video! Explore controllable video editing with explicit RGB and RGBA layers! 🔥🔥**  
 ~~[2026. 07. 26.] - Release the [paper](https://arxiv.org/abs/2607.25802v2) on arXiv!~~
 
@@ -157,7 +158,7 @@ Our training scripts are configured for `four NVIDIA A100 80GB GPUs`.
 # TO-DO list
 - [x] Release demo video
 - [ ] Release inference code and weights
-- [ ] Release dataset and benchmark
+- [x] Release dataset and benchmark
 - [ ] Release training code
 - [ ] Release ComfyUI
 
