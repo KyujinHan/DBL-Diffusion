@@ -92,6 +92,7 @@ TriLayer-RGBA/
 │       ├── fg00_alpha.mp4 # FG alpha matte w/ visual effect
 │       └── dt_fg00_rgb.mp4 # FG RGB w/ visual effect
 ```
+> `{video_name}` denotes the video filename without the .mp4 extension, and the corresponding video names can be found in the Excel file.
 
 | Dataset | **Link🤗** | Number of videos | Frames | Resolution | Public |
 | --- | --- | --- | --- | --- | --- |
