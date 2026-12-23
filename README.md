@@ -70,7 +70,7 @@ The composite video contains the original scene with the object present. The for
 | --- | --- | --- | --- | --- | --- |
 | **TriLayer** | **[kyujinpy/TriLayer-RGBA🤗](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA)** | 3,908 | 81 | 480 x 832 | ❌(TODO) |
 | **VLD-Benchmark** | **[kyujinpy/VLD-Benchmark🤗](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark)** | 50 | 81 | 480 x 832 | ✅ |
-> VLD-Benchmark: Independent video layer decomposition benchamark
+> VLD-Benchmark: Independent video layer decomposition benchmark
 
 ## Background refinement
 | ![](./images/agbi.jpg) | 
