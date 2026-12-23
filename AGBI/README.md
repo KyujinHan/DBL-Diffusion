@@ -24,4 +24,4 @@ python agbi_refined.py
 | Initial Injection Steps | 10 |
 
 ## References
-- 
+- [Training-free video editing](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing). 
