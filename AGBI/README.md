@@ -1,7 +1,7 @@
-# Appearance-Guided Background Inpainting
+# Appearance-Guided Background Inpainting✨
 A training-free approach to removing residual artifacts and restoring background appearance.
 
-## Implementation
+## Implementation✨
 ```python
 python agbi_refined.py
 ```
@@ -17,7 +17,7 @@ AGBI/
 ```
 > Here, we generate `source_bg_video` using [ROSE](https://rose2025-inpaint.github.io/).
 
-## Core Codes
+## Core Codes✨
 - ??
 - ??
 
