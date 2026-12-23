@@ -217,4 +217,3 @@ dependencies:
       - xformers==0.0.29.post1
       - zipp==3.23.0
       - zstandard==0.25.0
-prefix: /login3-data/kyujin/anaconda3/envs/dbl-diffuion
