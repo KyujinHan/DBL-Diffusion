@@ -63,7 +63,8 @@ The composite video contains the original scene with the object present.
 The foreground video and its alpha matte capture both opaque object regions and semi-transparent effects such as shadows and reflections.   
 The background video contains neither the object nor its associated effects, serving as a clean reference for decomposition and as the input for layered object insertion.   
   
-Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background. The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
+Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background.   
+The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
 
 ```
 # TriLayer file structure (recommendation)
