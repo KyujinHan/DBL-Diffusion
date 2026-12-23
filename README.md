@@ -42,7 +42,7 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 # News
 **[2026. 12. 23.] - Release out video layer decomposition benchmark! Please check out [kyujinpy/VLD-Benchmark](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark)! 🔥**  
 **[2026. 12. 18.] - DBL-Diffusion has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)! 🎉🎉**  
-**[2026. 09. 28.] - Release the recent version of [paper](https://arxiv.org/abs/2607.25802) on arXiv! Check out our improved results and more examples! 😎😎**  
+**[2026. 09. 28.] - Release the recent version of [paper](https://arxiv.org/abs/2607.25802) on arXiv! Check out our improved results and more examples!**  
 **[2026. 09. 27.] - Release the [project-page](https://kyujinhan.github.io/dual-branch-layered-diffusion/) and teaser video! Explore controllable video editing with explicit RGB and RGBA layers! 🔥🔥**  
 ~~[2026. 07. 26.] - Release the [paper](https://arxiv.org/abs/2607.25802v2) on arXiv!~~
 
