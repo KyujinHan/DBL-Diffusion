@@ -41,12 +41,12 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 
 **🤗We will publicly release the code, dataset, and pretrained models soon ([issue #1](https://github.com/KyujinHan/DBL-Diffusion/issues/1)).🤗**  
 
-# News
-**⭐[2026. 12. 24.] - Release out TriLayer dataset! Please check out [kyujinpy/TriLayer-RGBA](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA)! 🔥🔥**  
-**[2026. 12. 23.] - 🔥 We have released our Video Layer Decomposition Benchmark! Check it out on [kyujinpy/VLD-Benchmark](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark)**  
-**[2026. 12. 18.] - DBL-Diffusion has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)! 🎉🎉**  
-**[2026. 09. 27.] - Release the [project-page](https://kyujinhan.github.io/dual-branch-layered-diffusion/) and teaser video! Explore controllable video editing with explicit RGB and RGBA layers! 🔥🔥**  
-~~[2026. 07. 26.] - Release the [paper](https://arxiv.org/abs/2607.25802v2) on arXiv!~~
+## 📢 News
+- **2026.12.24** 🔥 **TriLayer Dataset** is now available! Download it on [Hugging Face](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA).
+- **2026.12.23** 🔥 **Video Layer Decomposition Benchmark** is now available! Check out [VLD-Benchmark](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark).
+- **2026.12.18** 🎉 **DBL-Diffusion** has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)!
+- **2026.09.27** 🚀 We have released our [project page](https://kyujinhan.github.io/dual-branch-layered-diffusion/) and teaser video! Explore controllable video editing with explicit RGB and RGBA layers.
+- ~~[2026. 07. 26.] - Release the [paper](https://arxiv.org/abs/2607.25802v2) on arXiv!~~
 
 # Table of Contents📖
 1. [TriLayer Datasets📚](https://github.com/KyujinHan/DBL-Diffusion#trilayer-dataset)
