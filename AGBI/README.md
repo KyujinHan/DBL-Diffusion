@@ -1,0 +1,27 @@
+# Appearance-Guided Background Inpainting
+A training-free approach to removing residual artifacts and restoring background appearance.
+
+## Implementation
+```python
+python agbi_refined.py
+```
+> Implement `trilayer_inpainting_caption_subset.csv`
+
+## Core Codes
+- ??
+- ??
+
+## Hyperparameters
+| Hyperparameter | Value |
+| :--- | :--- |
+| Pretrained | [Wan2.1-VACE-1.3B-diffusers](https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B-diffusers) |
+| Scheduler | UniPCMultistepScheduler |
+| Target Sampling Steps | 50 |
+| Classifier-Free Guidance Scale | 5.0 |
+| Noise Strength | 0.8 |
+| Start Timestep Index | 11 |
+| Flow Shift | 3.0 |
+| Initial Injection Steps | 10 |
+
+## References
+- 
