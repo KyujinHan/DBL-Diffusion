@@ -92,8 +92,12 @@ To this end, we propose the **✨Appearance-Guided Background Inpainting (AGBI)�
 > ✨Code reference: [Training-free video editing](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing). 
 
 # Conda🤖
-```python
-(To be continue...)
+```bash
+conda env create -f dbl_diffusion_environment.yml
+conda activate dbl-diffusion
+
+cd ./diffusers
+pip install -e .
 ```
   
 # Inference🌊
