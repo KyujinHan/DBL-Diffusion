@@ -69,9 +69,28 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 Although each sample contains three aligned videos, these are not independent layers; the composite is physically formed by alpha-compositing the foreground layer onto the background.   
 The dataset contains **3,908 video triplets** spanning diverse objects, motions, environments, and lighting conditions.
 
-```
-# TriLayer file structure
-(TODO)
+```bash
+# Key File Description
+
+TriLayer-RGBA/
+├── transparency_pexels_final_alpha_quality_final.xlsx # Video Object Insertion Caption
+├── trilayer_inpainting_caption_final.xlsx # Video Inpainting Caption
+├── gt_video/ # Composite ground-truth
+│   └── {video_name}.mp4
+├── sam_mask_video/ # Object SAM binary mask
+│   └── Mask_{video_name}.mp4
+├── matanyone_mask_video/ # Object alpha matte
+│   ├── {video_name}_fgr.mp4
+│   └── {video_name}_pha.mp4
+├── bg_agbi_video/ # Refined BG ground-truth
+│   └── {video_name}_BG.mp4
+├── ROSE_bg_video/ # Naive BG videos
+│   └── ROSE_{video_name}.mp4
+├── gen_omnimatte_rgba_fg_video/
+│   └── {video_name}.mp4/
+│       ├── bg.mp4
+│       ├── fg00_alpha.mp4 # FG alpha matte w/ visual effect
+│       └── dt_fg00_rgb.mp4 # FG RGB w/ visual effect
 ```
 
 | Dataset | **Link🤗** | Number of videos | Frames | Resolution | Public |
