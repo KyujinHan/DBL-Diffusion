@@ -7,6 +7,16 @@ python agbi_refined.py
 ```
 > Implement `trilayer_inpainting_caption_subset.csv`
 
+## Ready
+```bash
+AGBI/
+├── background_refine_agbi # Results (folder)
+├── comp_video # Input composite videos (folder)
+├── mask_video # Foreground binary mask videos (folder)
+└── source_bg_video # Naive background reconstruction results (folder)
+```
+> Here, we generate `source_bg_video` using [ROSE](https://rose2025-inpaint.github.io/).
+
 ## Core Codes
 - ??
 - ??
