@@ -128,16 +128,21 @@ pip install -e .
   
 # Inference🌊
 ```
-# Model weights location (recommendation) [User Configuration]
+# Model weights location (recommendation)
 ├── finetune
-│   ├── dbl-decompose-checkpoint
+│   ├── dbl-decompose-checkpoint # [User Configuration]
 │   |   └── unicon_transformer/
 │   |   |   ├── config.json
 │   |   |   └── diffusion_pytorch_model.safetensors
-│   └── dbl-insert-checkpoint
+│   └── dbl-insert-checkpoint # [User Configuration]
 │   |   ├── unicon_transformer/
 │   |   |   ├── config.json
 │   |   |   └── diffusion_pytorch_model.safetensors
+│   ├── dataset/
+│   |   ├── insert/ # insertion examples
+│   |   ├── LVOI_subset_examples.xlsx
+│   |   ├── decompose/ # decomposition examples
+│   |   └── LD_subset_examples.xlsx
 ```
 
 | Model | **Link🤗** | Frames | Resolution | CFG | Public |
@@ -187,10 +192,6 @@ DBL-Diffusion/
 │   ├── utils/
 │   ├── data/
 │   ├── dataset/
-│   |   ├── insert/ # insertion examples
-│   |   ├── LVOI_subset_examples.xlsx
-│   |   ├── decompose/ # decomposition examples
-│   |   ├── LD_subset_examples.xlsx
 │   |   ├── TriLayer-RGBA/ # TriLayer Dataset [User Configuration]
 │   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file [User Configuration]
 │   ├── dbl-decompose-checkpoint/
