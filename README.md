@@ -171,7 +171,9 @@ DBL-Diffusion/
 │   ├── data/
 │   ├── dataset/
 │   |   ├── insert # insertion examples
+│   |   ├── LVOI_subset_examples.xlsx
 │   |   ├── decompose # decomposition examples
+│   |   ├── LD_subset_examples.xlsx
 │   |   ├── TriLayer-RGBA/ # TriLayer Dataset [User Configuration]
 │   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file [User Configuration]
 │   ├── dbl-decompose-checkpoint
