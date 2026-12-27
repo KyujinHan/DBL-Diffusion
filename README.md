@@ -42,6 +42,7 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 **🤗We will publicly release the code, dataset, and pretrained models soon ([issue #1](https://github.com/KyujinHan/DBL-Diffusion/issues/1)).🤗**  
 
 ## 📢 News
+- **2026.12.27** 🔥 **DBL-Insert** is now available! Download it on [DBL-Insert](https://huggingface.co/kyujinpy/DBL-Insert).
 - **2026.12.24** 🔥 **TriLayer Dataset** is now available! Download it on [TriLayer-RGBA](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA).
 - **2026.12.23** 🔥 **Video Layer Decomposition Benchmark** is now available! Check out [VLD-Benchmark](https://huggingface.co/datasets/kyujinpy/VLD-Benchmark).
 - **2026.12.18** 🎉 **DBL-Diffusion** has been accepted to [ICLR 2027](https://openreview.net/forum?id=fDWkoNKQ9E&noteId=zwwPfhSXmg)!
