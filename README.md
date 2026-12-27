@@ -199,7 +199,7 @@ sh ./scripts/train_unicon_compact_vace_LVOI.sh
 ```bash
 sh ./scripts/train_unicon_compact_vace_LD.sh
 ```
-> Training script: [train_unicon_compact_vace_LD.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/train_unicon_compact_vace_LDsh)
+> Training script: [train_unicon_compact_vace_LD.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/train_unicon_compact_vace_LD.sh)
 
 > [!IMPORTANT]
 > Before training, please update the following paths in
