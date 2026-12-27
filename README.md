@@ -230,9 +230,17 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 # VFX🔥 ComfyUI Guideline🌠
 ![](./images/comfyui.PNG)  
 
+| Model | **Link🤗** | Frames | Resolution | CFG | Public |
+| --- | --- | --- | --- | --- | --- |
+| **RGBA VAE(WAN-Alpha)** | **[kyujinpy/WAN-Alpha-v1.0🤗](https://huggingface.co/kyujinpy/WAN-Alpha-v1.0)** | - | - | - | ✅ (unofficial) |
+| **DBL-Insert-VFX** | **[kyujinpy/DBL-Insert-VFX🤗](https://huggingface.co/kyujinpy/DBL-Insert-VFX)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
+| **DBL-Decompose-VFX** | **[kyujinpy/DBL-Decompose-VFX🤗](https://huggingface.co/kyujinpy/DBL-Decompose-VFX)** | 81 | 480 x 832 | 5.0 | ❌(TODO) |
+> Our VFX models support four types of effects: `fire`, `smoke`, `water`, and `explosion`.
+
 ```python
 (To be continue...)
 ```
+
 
 # TO-DO list
 - [x] Release demo video
