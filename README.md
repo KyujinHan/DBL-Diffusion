@@ -236,10 +236,11 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 
 # TO-DO list
 - [x] Release demo video
-- [ ] Release inference code and weights
 - [x] Release dataset and benchmark
 - [x] Release training code
-- [ ] Release ComfyUI
+- [ ] Release inference code and weights
+- [ ] Release `diffusers🤗` library.
+- [ ] Release VFX ComfyUI (with `ETRI`)
 
 # BibTex
 ```
@@ -250,3 +251,6 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
   year      = {2027},
 }
 ```
+
+# Acknowledgement
+(TO BE CONTINUE...)
