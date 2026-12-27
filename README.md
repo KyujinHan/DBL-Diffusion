@@ -182,8 +182,18 @@ DBL-Diffusion/
 
 ## DBL-Insert⭐
 ```python
-(To be continue...)
+sh ./scripts/train_unicon_compact_vace_LVOI.sh
 ```
+> Training script: [train_unicon_compact_vace_LVOI.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/train_unicon_compact_vace_LVOI.sh)
+
+> [!IMPORTANT]
+> Before training, please update the following paths in
+> `./scripts/train_unicon_compact_vace_LVOI.sh`.
+> ```bash
+> --dataset_folder ./dataset/TriLayer-RGBA \
+> --output_dir ./dbl-insert-checkpoint \
+> --rgba_vae_checkpoint ./VAE-checkpoints \
+> ```
 
 ## DBL-Decompose⭐
 ```python
