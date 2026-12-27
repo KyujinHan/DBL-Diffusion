@@ -179,10 +179,6 @@ class LVOI_Dataset_VE(Dataset):
             new_mask[ymin:ymax+1, xmin:xmax+1] = 1.0
             ####
 
-            #### mask seq upgrade (나중에)
-            # TODO
-            ####
-
             masks_list.append(new_mask)
 
         cap.release()
@@ -589,10 +585,6 @@ class LVOI_Dataset_VE_Inference(Dataset):
                 mask /= 255.0
 
             mask = np.where(mask > 0.5, 1., 0.)
-
-            #### mask seq upgrade (나중에)
-            # TODO
-            ####
 
             masks_list.append(mask)
 
