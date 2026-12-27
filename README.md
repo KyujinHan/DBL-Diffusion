@@ -129,7 +129,15 @@ pip install -e .
 # Inference🌊
 ```
 # Model weights location (recommendation)
-(TODO)
+├── finetune
+│   ├── dbl-decompose-checkpoint
+│   |   └── unicon_transformer/
+│   |   |   ├── config.json
+│   |   |   └── diffusion_pytorch_model.safetensors
+│   └── dbl-insert-checkpoint
+│   |   ├── unicon_transformer/
+│   |   |   ├── config.json
+│   |   |   └── diffusion_pytorch_model.safetensors
 ```
 
 | Model | **Link🤗** | Frames | Resolution | CFG | Public |
@@ -140,9 +148,18 @@ pip install -e .
 > ⚠️Inference time (`one A100 80GB`): about 60 min per video.
 
 ## DBL-Insert⭐
-```python
-(To be continue...)
+```bash
+sh ./scripts/unicon_vace_LVOI_inference.sh
 ```
+> Inference script: [unicon_vace_LVOI_inference.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/unicon_vace_LVOI_inference.sh)
+
+> [!IMPORTANT]
+> Before training, please update the following paths in
+> `./scripts/unicon_vace_LVOI_inference.sh`.
+> ```bash
+> --checkpoint_path ./dbl-insert-checkpoint \
+> --rgba_vae_checkpoint ./VAE-checkpoints \
+> ```
 
 ## DBL-Decompose⭐
 ```python
@@ -163,21 +180,21 @@ Below are example paths for the dataset and checkpoints used in training.
 # Example path
 
 DBL-Diffusion/
-├── finetune
+├── finetune/
 │   ├── VAE-checkpoints/
 │   |   └── rgba/ # RGBA VAE checkpoint [User Configuration]
 │   ├── scripts/
 │   ├── utils/
 │   ├── data/
 │   ├── dataset/
-│   |   ├── insert # insertion examples
+│   |   ├── insert/ # insertion examples
 │   |   ├── LVOI_subset_examples.xlsx
-│   |   ├── decompose # decomposition examples
+│   |   ├── decompose/ # decomposition examples
 │   |   ├── LD_subset_examples.xlsx
 │   |   ├── TriLayer-RGBA/ # TriLayer Dataset [User Configuration]
 │   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file [User Configuration]
-│   ├── dbl-decompose-checkpoint
-│   └── dbl-insert-checkpoint
+│   ├── dbl-decompose-checkpoint/
+│   └── dbl-insert-checkpoint/
 ```
 
 ## DBL-Insert⭐
@@ -203,7 +220,7 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 
 > [!IMPORTANT]
 > Before training, please update the following paths in
-> `./scripts/train_unicon_compact_vace_LVOI.sh`.
+> `./scripts/train_unicon_compact_vace_LD.sh`.
 > ```bash
 > --dataset_folder ./dataset/TriLayer-RGBA \
 > --output_dir ./dbl-decompose-checkpoint \
