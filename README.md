@@ -181,7 +181,7 @@ DBL-Diffusion/
 ```
 
 ## DBL-Insert⭐
-```python
+```bash
 sh ./scripts/train_unicon_compact_vace_LVOI.sh
 ```
 > Training script: [train_unicon_compact_vace_LVOI.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/train_unicon_compact_vace_LVOI.sh)
@@ -196,9 +196,19 @@ sh ./scripts/train_unicon_compact_vace_LVOI.sh
 > ```
 
 ## DBL-Decompose⭐
-```python
-(To be continue...)
+```bash
+sh ./scripts/train_unicon_compact_vace_LD.sh
 ```
+> Training script: [train_unicon_compact_vace_LD.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/train_unicon_compact_vace_LDsh)
+
+> [!IMPORTANT]
+> Before training, please update the following paths in
+> `./scripts/train_unicon_compact_vace_LVOI.sh`.
+> ```bash
+> --dataset_folder ./dataset/TriLayer-RGBA \
+> --output_dir ./dbl-decompose-checkpoint \
+> --rgba_vae_checkpoint ./VAE-checkpoints \
+> ```
 
 # ComfyUI Guideline🌠
 ![](./images/comfyui.PNG)  
