@@ -53,7 +53,7 @@ Experiments demonstrate that explicit layer modeling substantially improves both
 2. [Conda🤖](https://github.com/KyujinHan/DBL-Diffusion#conda)
 3. [Inference🌊](https://github.com/KyujinHan/DBL-Diffusion#inference)
 4. [Training🤗](https://github.com/KyujinHan/DBL-Diffusion#training)
-5. [ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
+5. [VFX ComfyUI🌠](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
 6. [BibTex](https://github.com/KyujinHan/DBL-Diffusion#comfyui)
 
   
@@ -227,7 +227,7 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 > --rgba_vae_checkpoint ./VAE-checkpoints \
 > ```
 
-# ComfyUI Guideline🌠
+# VFX🔥 ComfyUI Guideline🌠
 ![](./images/comfyui.PNG)  
 
 ```python
