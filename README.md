@@ -158,6 +158,22 @@ Our training scripts are configured for `four NVIDIA A100 80GB GPUs`.
 > and our training code has not yet been tested.
 > Please verify the dataset structure before training.
 
+Below are example paths for the dataset and checkpoints used in training.  
+```bash
+# Example path
+
+DBL-Diffusion/
+├── finetune
+│   ├── VAE-checkpoints/
+│   |   └── rgba/ # RGBA VAE checkpoint (folder)
+│   ├── scripts/
+│   ├── utils/
+│   ├── data/
+│   ├── dataset/
+│   |   ├── TriLayer-RGBA/ # TriLayer Dataset (foider)
+│   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file (folder)
+```
+
 ## DBL-Insert⭐
 ```python
 (To be continue...)
