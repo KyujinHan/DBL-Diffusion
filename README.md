@@ -253,10 +253,10 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 
 # BibTex
 ```
-@article{han2027explicitlayer,
+@inproceedings{han2027explicitlayer,
   author    = {Han, kyujin and Shin, seungjoo and Cho, sunghyun},
   title     = {Explicit Layer Modeling for Video Object Insertion and Video Layer Decomposition},
-  journal   = {International Conference on Learning Representations},
+  booktitle = {International Conference on Learning Representations},
   year      = {2027},
 }
 ```
