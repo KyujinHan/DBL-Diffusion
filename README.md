@@ -221,7 +221,7 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 - [x] Release demo video
 - [ ] Release inference code and weights
 - [x] Release dataset and benchmark
-- [ ] Release training code
+- [x] Release training code
 - [ ] Release ComfyUI
 
 # BibTex
