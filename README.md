@@ -165,13 +165,17 @@ Below are example paths for the dataset and checkpoints used in training.
 DBL-Diffusion/
 ├── finetune
 │   ├── VAE-checkpoints/
-│   |   └── rgba/ # RGBA VAE checkpoint (folder)
+│   |   └── rgba/ # RGBA VAE checkpoint [User Configuration]
 │   ├── scripts/
 │   ├── utils/
 │   ├── data/
 │   ├── dataset/
-│   |   ├── TriLayer-RGBA/ # TriLayer Dataset (foider)
-│   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file (folder)
+│   |   ├── insert # insertion examples
+│   |   ├── decompose # decomposition examples
+│   |   ├── TriLayer-RGBA/ # TriLayer Dataset [User Configuration]
+│   |   └── transparency_pexels_final_alpha_quality_final.xlsx # training file [User Configuration]
+│   ├── dbl-decompose-checkpoint
+│   └── dbl-insert-checkpoint
 ```
 
 ## DBL-Insert⭐
