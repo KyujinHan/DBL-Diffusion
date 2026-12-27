@@ -128,7 +128,7 @@ pip install -e .
   
 # Inference🌊
 ```
-# Model weights location (recommendation)
+# Model weights location (recommendation) [User Configuration]
 ├── finetune
 │   ├── dbl-decompose-checkpoint
 │   |   └── unicon_transformer/
