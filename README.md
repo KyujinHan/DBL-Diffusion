@@ -168,8 +168,17 @@ sh ./scripts/unicon_vace_LVOI_inference.sh
 
 ## DBL-Decompose⭐
 ```python
-(To be continue...)
+sh ./scripts/unicon_vace_LD_inference.sh
 ```
+> Inference script: [unicon_vace_LD_inference.sh](https://github.com/KyujinHan/DBL-Diffusion/blob/master/finetune/scripts/unicon_vace_LD_inference.sh)
+
+> [!IMPORTANT]
+> Before training, please update the following paths in
+> `./scripts/unicon_vace_LD_inference.sh`.
+> ```bash
+> --checkpoint_path ./dbl-decompose-checkpoint \
+> --rgba_vae_checkpoint ./VAE-checkpoints \
+> ```
 
 # Training🤗
 First, you need to prepare [TriLayer](https://huggingface.co/datasets/kyujinpy/TriLayer-RGBA) dataset and ensure that its directory structure matches the format above.  
