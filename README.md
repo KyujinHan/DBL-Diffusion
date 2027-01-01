@@ -272,4 +272,4 @@ sh ./scripts/train_unicon_compact_vace_LD.sh
 ```
 
 # Acknowledgement
-(TO BE CONTINUE...)
+This work was supported by the Institute of Information & Communications Technology Planning & Evaluation (IITP) grants funded by the Korea government (MSIT) (No. RS-2024-00395401, Development of VFX creation and combination using generative AI; No. RS-2026-25511821; No. RS-2019-II191906, Artificial Intelligence Graduate School Program (POSTECH); No. RS-2024-00457882, AI Research Hub Project).
